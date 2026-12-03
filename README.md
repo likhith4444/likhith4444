@@ -7,9 +7,9 @@
 
 - 🔭 Currently building **[SplitLedger](https://github.com/likhith4444/Splitledger)**, a shared-expense ledger (Spring Boot + MySQL + Docker)
 - 🌱 Learning Kubernetes (preparing for the CKA) and distributed-systems design
-- 🎓 [TODO: Degree, University, Graduation year]
-- 💼 Open to **[TODO: Software Engineer / Backend / Cloud]** roles, starting **[TODO: date]**
-- 📫 [TODO: your.email@example.com] · [LinkedIn](https://www.linkedin.com/in/[TODO]) · [Resume](https://[TODO-link-to-resume.pdf])
+- 🎓 Masters in Computer Science, FSU - 2025
+- 💼 Open to **[Software Engineer / Backend / Cloud]** roles
+- 📫 [yaramalalikhithkumar@gmail.com] · [LinkedIn](https://www.linkedin.com/in/likhithy44/) 
 
 ---
 
