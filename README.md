@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="mailto:yaramalalikhithkumar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/likhithy44/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/[TODO-your-linkedin]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="[TODO-link-to-resume-pdf]"><img src="https://img.shields.io/badge/Resume-333333?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 </p>
 
@@ -66,7 +66,8 @@
 |---|---|---|
 | 🏢 [**TaskFlow SaaS**](https://github.com/likhith4444/multi-tenant-saas-platform) | Multi-tenant SaaS built as microservices: API gateway, auth (JWT), organizations, projects/tasks, billing and notifications | Java · Spring Boot · Docker |
 | 💸 [**SplitLedger**](https://github.com/likhith4444/Splitledger) 🚧 | Expense-splitting backend that tracks group expenses, balances and settle-ups. *Work in progress* | Java · Spring Boot · MySQL · Docker |
-| ☁️ [**Serverless Task Manager**](https://github.com/likhith4444/serverless-task-manager-aws) | Serverless web app: S3-hosted frontend calling a Lambda backend through API Gateway | AWS Lambda · API Gateway · S3 · JavaScript |
+| 🔗 [**SnapLink**](https://github.com/likhith4444/snaplink) | Cloud-native URL shortener with Redis caching, distributed rate limiting, Kubernetes manifests (HPA, probes, PDB), Prometheus metrics and Testcontainers tests | Java 21 · Spring Boot · PostgreSQL · Redis · Kubernetes |
+| ⚡ [**Serverless Data Pipeline**](https://github.com/likhith4444/serverless-data-pipeline) | Event-driven pipeline: S3 uploads → Lambda validation → DynamoDB, with idempotent writes, quarantine for bad rows, DLQ and alarms. All infra in Terraform | Python · AWS Lambda · S3 · DynamoDB · API Gateway · Terraform |
 | 🔬 [**Data-Driven Domain Discovery**](https://github.com/likhith4444/DB-Grp-D4) | Graduate group project implementing a research paper on discovering domains in structured datasets | C++ |
 
 ---
